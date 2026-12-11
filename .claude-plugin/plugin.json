@@ -1,0 +1,8 @@
+{
+  "name": "nickolaus-skills",
+  "description": "Small, composable agent skills that run on any agent.",
+  "author": { "name": "Nickolaus" },
+  "repository": "https://github.com/Nickolaus/skills",
+  "license": "MIT",
+  "keywords": ["skills", "documentation"]
+}

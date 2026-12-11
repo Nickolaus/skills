@@ -1,0 +1,13 @@
+{
+  "name": "nickolaus",
+  "owner": { "name": "Nickolaus" },
+  "description": "Nickolaus's agent skills.",
+  "plugins": [
+    {
+      "name": "nickolaus-skills",
+      "source": "./",
+      "description": "Small, composable agent skills that run on any agent.",
+      "category": "productivity"
+    }
+  ]
+}

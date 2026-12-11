@@ -1,0 +1,12 @@
+{
+  "name": "nickolaus-skills",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "check": "bun scripts/check.ts"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}

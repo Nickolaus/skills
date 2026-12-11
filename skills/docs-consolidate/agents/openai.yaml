@@ -1,0 +1,5 @@
+interface:
+  display_name: "Docs Consolidate"
+  short_description: "One home per fact, checked against code and pinned libraries"
+policy:
+  allow_implicit_invocation: false

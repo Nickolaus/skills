@@ -1,0 +1,47 @@
+DESCRIPTION Describe the skills repository and the rules every skill follows
+CATEGORY Structural
+NAMESPACE SkillsNS
+
+DEFINE SYSTEM Skills Repo AS skills
+    DEFINE DOMAIN Skill Catalog AS skills
+        DEFINE COMPONENT Docs Consolidate AS docs-consolidate
+    DEFINE DOMAIN Repo Tooling AS scripts
+    DEFINE DOMAIN Plugin Manifests AS .claude-plugin
+    DEFINE DOMAIN Decision Records AS docs
+    DEFINE DOMAIN Architecture AS adl
+
+# Structural assertions
+ASSERT(COMPONENTS in Skill Catalog are direct child directories that contain SKILL.md)
+ASSERT(the name in each SKILL.md frontmatter equals its COMPONENT directory name)
+ASSERT(Skill Catalog contains no symlinks)
+
+# Composition
+ASSERT(no COMPONENT in Skill Catalog references a file inside another COMPONENT)
+ASSERT(a COMPONENT reaches another COMPONENT only with the sentence
+       Call the Skill tool with "<name>".)
+ASSERT(every skill a COMPONENT calls is a COMPONENT in Skill Catalog)
+ASSERT(no COMPONENT calls the Skill tool with a user-invoked COMPONENT)
+
+# Invocation parity
+FOREACH COMPONENT c IN Skill Catalog DO
+    ASSERT(c sets disable-model-invocation to true exactly when
+           c/agents/openai.yaml sets allow_implicit_invocation to false)
+END
+
+# Portability
+ASSERT(SKILL.md frontmatter uses only Agent Skills spec fields plus disable-model-invocation,
+       with values the Agent Skills spec allows)
+ASSERT(Skills Repo installs without host-specific scripts or paths)
+
+# Naming
+ASSERT(each COMPONENT name in Skill Catalog starts with a domain registered in scripts/naming.json
+       or equals an allowlisted plain name there, stays within its length and segment limits,
+       is not on its deny-list, and contains neither claude nor anthropic)
+
+# Plugin manifests
+ASSERT(Plugin Manifests hold exactly plugin.json and marketplace.json, and no .codex-plugin exists)
+ASSERT(plugin.json declares no skills key)
+ASSERT(the marketplace name contains no dots)
+ASSERT(the marketplace lists the plugin with source ./ under the plugin.json name)
+ASSERT(the marketplace entry sets no version)
+ASSERT(plugin.json sets a version only when package.json sets the same one)

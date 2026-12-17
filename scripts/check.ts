@@ -170,6 +170,15 @@ function checkComposition(skills: Skill[]) {
           else if (target.userInvoked) fail(file, `calls user-invoked skill "${called}"; only a human can start it`);
         }
       }
+
+      // References run one way: a model-invoked skill never names a user-invoked one.
+      if (!skill.userInvoked) {
+        for (const other of skills.filter((s) => s.userInvoked)) {
+          if (new RegExp(`(^|[^a-z0-9-])${other.name}([^a-z0-9-]|$)`, "m").test(text)) {
+            fail(file, `model-invoked skill names user-invoked skill "${other.name}"; references run from orchestrator to primitive only`);
+          }
+        }
+      }
     }
   }
 }

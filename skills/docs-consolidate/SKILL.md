@@ -10,7 +10,7 @@ Turn a sprawling doc set into a small one a reader can trust. A finished run lea
 
 - each fact stated once, in its **canonical home**, with links where other docs need it;
 - each doc serving one audience (people, agents, or both) and one purpose;
-- each kept claim true against the **truth order** in [SOURCES.md](SOURCES.md);
+- each kept claim true against the **truth order**;
 - each rationale, constraint and gotcha still findable after the doc that held it is gone;
 - no link, from any file, pointing at a removed doc or section.
 
@@ -18,7 +18,9 @@ Fewer words is the result, not the goal. A run that cuts half the text but loses
 
 The **target** is what the user named: a repo, a folder, a topic or files. With none named, ask. The target bounds what you change, not what you read: duplicates, homes and evidence outside it all count. Changes you would make outside it go in the plan as suggestions, not rows; only inbound links get repointed everywhere.
 
-Read the project's design records first when they exist (see [SOURCES.md](SOURCES.md)); the docs must agree with them.
+Call the Skill tool with "docs-maintenance".
+It holds the rules every step applies: read design records first, doc kinds, the truth order and evidence, canonical homes, glossary terms, what to cut and what must survive. If it cannot be loaded, stop and tell the user to install docs-maintenance alongside this skill. [VERDICTS.md](VERDICTS.md) turns those rules into plan rows.
+
 
 ## Process
 
@@ -28,7 +30,7 @@ Keep every artifact in a run directory, `<OS temp dir>/docs-consolidate-<timesta
 
 List every doc in the target: Markdown, MDX and plain text, plus agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/copilot-instructions.md` and their kin) and diagram files, at any depth. For a topic, search for its terms and their glossary synonyms, not only file names. Leave out vendored, generated and build trees.
 
-For each doc, record its kind, audience and purpose (see [ASSESS.md](ASSESS.md)), its word count, and its inbound links from any file, code and CI config included. Record the baseline: docs, words, words in agent instruction files, broken links.
+For each doc, record its kind, audience and purpose, its word count, and its inbound links from any file, code and CI config included. Record the baseline: docs, words, words in agent instruction files, broken links.
 
 Done when every file in the target is in the inventory or listed as left out, with a reason.
 
@@ -36,7 +38,7 @@ Done when every file in the target is in the inventory or listed as left out, wi
 
 Group the docs into **clusters** by topic, not by folder, so docs that repeat each other land together. A doc that spans topics joins its main cluster and is noted as touching the others. Working notes join the topic they are about; when they are too many or too long to read alongside that topic's living docs, they get clusters of their own.
 
-For each topic, choose the one doc that should be its canonical home, using "Canonical homes" in [ASSESS.md](ASSESS.md). Prefer an existing doc; a new one gets a `create` row. Write this map to the run directory; every merge and move follows it.
+For each topic, choose the one doc that should be its canonical home, by the canonical-home rules. Prefer an existing doc; a new one gets a `create` row. Write this map to the run directory; every merge and move follows it.
 
 Done when every topic has exactly one home and every doc is in exactly one cluster.
 
@@ -44,10 +46,10 @@ Done when every topic has exactly one home and every doc is in exactly one clust
 
 With about 15 docs or fewer, or a set that fits comfortably in your context, assess it yourself as one cluster. Otherwise dispatch one subagent per cluster, in parallel, each started with a fresh context window and given the cluster brief from [BRIEFS.md](BRIEFS.md). Without subagents, assess clusters one at a time and write each result before starting the next.
 
-For each cluster, following [ASSESS.md](ASSESS.md):
+For each cluster, following the rules and [VERDICTS.md](VERDICTS.md):
 
 1. Read every doc in full. Judging a doc from its name or its first screen is the most common failure.
-2. List each checkable claim and check it against [SOURCES.md](SOURCES.md).
+2. List each checkable claim and check it against the truth order.
 3. Give each doc one verdict, and log every fact that is removed, moved or changed in the ledger, in the format of [PLAN-FORMAT.md](PLAN-FORMAT.md).
 
 Done when every doc has one verdict; every checkable claim in surviving text is verified, fixed or flagged; and every removed fact that carried information has a ledger line naming where it survives, or the evidence that it was false.

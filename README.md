@@ -10,6 +10,10 @@ Small, independent agent skills that compose by name. Each skill is a folder wit
 
 - **docs-consolidate**: point it at a repo, folder, topic or file. It merges duplicated docs, trims chatty ones, deletes stale ones and fixes claims against the code and the library versions you pin. You approve a plan before any file changes.
 
+### Model-invoked
+
+- **docs-maintenance**: keeps docs true while an agent works. It changes docs in place instead of appending, restructures instead of piling up, checks claims against the code, and leaves the story of a change to the commit. Both skills share its rules.
+
 ## Contributing
 
 Rules and decisions live in [AGENTS.md](AGENTS.md). Run `bun install && bun run check` before committing.

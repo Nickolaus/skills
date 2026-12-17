@@ -40,6 +40,10 @@ _Avoid_: Cleanup, refactor, dedupe
 What the user points consolidation at: a repo, a folder, a topic, or a list of files.
 _Avoid_: Scope, input
 
+**Living doc**:
+A doc that describes how things are, or how to do something, now: a README, guide, reference, explanation or agent instruction file. It states the present and is changed in place.
+_Avoid_: Current doc, live doc
+
 **Design record**:
 A source that states intent and carries an explicit status or a tooling check, such as a decision record, an architecture model kept as code, or the glossary. It is edited in place while its scope and intent hold, and superseded when they change.
 _Avoid_: Architecture doc, spec

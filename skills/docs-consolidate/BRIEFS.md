@@ -1,6 +1,6 @@
 # Briefs
 
-Fill in every `<...>` with absolute paths, so a subagent with a fresh context window needs nothing else.
+Fill in every `<...>`: paths as absolute paths, pasted rules as full text, so a subagent with a fresh context window needs nothing else and loads no skill itself.
 
 ## Cluster brief
 
@@ -16,8 +16,9 @@ Topic homes for the whole target: <path to the map in the run directory>
 Repo root: <path>
 Design records: <paths of the design records that exist>
 
-How to judge: <path to ASSESS.md>
-How to check claims and write evidence: <path to SOURCES.md>
+Rules (doc kinds, truth order, evidence, canonical homes, what to cut, what must survive):
+<the Kinds section of docs-maintenance and every sibling file it links to, pasted here in full>
+How rules become rows: <path to VERDICTS.md>
 Output format: <path to PLAN-FORMAT.md>, tables Docs, Claims and Ledger.
 
 Steps:
@@ -36,7 +37,8 @@ Reply with the output path and one line per delete, merge and fix.
 You are checking planned doc changes. You have not seen how they were decided; assume each one may be wrong. Read files freely; change nothing.
 
 Repo root: <path>
-How to read evidence: <path to SOURCES.md>
+How to read evidence:
+<the truth order and the evidence rules from docs-maintenance, pasted here in full>
 Rows: <path to plan.md in the run directory>, rows <IDs>
 
 For each row:

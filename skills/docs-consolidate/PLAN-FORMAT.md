@@ -27,7 +27,7 @@ Verdicts:
 - **flag**: a human decides what happens to the doc. `why` holds the one question that decides it.
 - **create**: a new doc that becomes a topic's home, such as a proposed ADR. `file` is the path it will have; `words` is `0 → <projected>`.
 
-The kinds limit the verdicts as [ASSESS.md](ASSESS.md) describes: a record takes only `keep`; a design record takes `keep` or scope-preserving fixes; a working note takes `keep`, `merge` or `delete`, or a flag when unsure.
+The kind of a doc limits its verdicts, as [VERDICTS.md](VERDICTS.md) describes.
 
 ## Claims
 
@@ -40,9 +40,9 @@ One row per claim that is fixed or flagged. Verified claims need no row.
 | `verdict` | `fix` or `flag`. |
 | `claim` | The exact text in question. |
 | `correction` | For `fix`: the replacement text. For `flag`: the question a human must answer. |
-| `evidence` | In the format of [SOURCES.md](SOURCES.md). For drift, both sides. |
+| `evidence` | In the evidence format of docs-maintenance. For drift, both sides. |
 
-A `fix` needs evidence that states the correction directly. A record or a drift item only ever gets a `flag`. A fix to a design record leaves its intent unchanged.
+A `fix` needs evidence that states the correction directly. A record or a drift item only gets a `flag`.
 
 ## Ledger
 

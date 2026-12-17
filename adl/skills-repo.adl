@@ -5,6 +5,7 @@ NAMESPACE SkillsNS
 DEFINE SYSTEM Skills Repo AS skills
     DEFINE DOMAIN Skill Catalog AS skills
         DEFINE COMPONENT Docs Consolidate AS docs-consolidate
+        DEFINE COMPONENT Docs Maintenance AS docs-maintenance
     DEFINE DOMAIN Repo Tooling AS scripts
     DEFINE DOMAIN Plugin Manifests AS .claude-plugin
     DEFINE DOMAIN Decision Records AS docs
@@ -21,6 +22,7 @@ ASSERT(a COMPONENT reaches another COMPONENT only with the sentence
        Call the Skill tool with "<name>".)
 ASSERT(every skill a COMPONENT calls is a COMPONENT in Skill Catalog)
 ASSERT(no COMPONENT calls the Skill tool with a user-invoked COMPONENT)
+ASSERT(no model-invoked COMPONENT names a user-invoked COMPONENT)
 
 # Invocation parity
 FOREACH COMPONENT c IN Skill Catalog DO

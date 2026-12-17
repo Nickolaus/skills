@@ -11,7 +11,7 @@ Goal: decide what happens to each doc so that every fact lives once, in its home
 
 Cluster: <name>
 Docs: <paths>
-Also touching this topic (read, do not judge): <paths>
+Also touching this topic (read for context; give them no verdicts): <paths>
 Topic homes for the whole target: <path to the map in the run directory>
 Repo root: <path>
 Design records: <paths of the design records that exist>

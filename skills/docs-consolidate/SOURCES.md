@@ -4,12 +4,12 @@ Which source wins when two disagree, and how to check a third-party claim at the
 
 ## Truth order
 
-1. **Code** in the repo: source, tests, configuration, scripts, CI, schemas, lockfiles. The truth for what the system does.
-2. **Decision records**: ADL files, ADRs and the domain glossary. The truth for why, and for what is intended.
+1. **Code** in the repo: source, tests, configuration, scripts, CI, lockfiles, and machine-checked contracts and schemas (such as OpenAPI, protobuf or JSON Schema). The truth for what the system does.
+2. **Design records**: sources that state intent and carry an explicit status or a tooling check, whatever their format. Examples: decision records (ADRs, accepted RFCs and design docs), architecture models kept as code (such as ADL or Structurizr), and the domain glossary for terms. The truth for why, and for what is intended. A source with neither a status nor a check is a doc under review, even when it looks authoritative.
 3. **Third-party sources** at the version the repo resolves.
 4. **The docs under review.** They win nothing.
 
-A higher source beats a lower one, with one exception: when code and a decision record disagree, that is **drift**. Flag it for a human, who decides whether the code or the record is wrong. Never settle drift by editing a doc.
+A higher source beats a lower one, with one exception: when code and a design record disagree, that is **drift**. Flag it for a human, who decides whether the code or the record is wrong. Never settle drift by editing a doc.
 
 ## Third-party claims
 

@@ -10,7 +10,7 @@ One row per doc in the inventory.
 | --- | --- |
 | `id` | Row ID. |
 | `file` | Path, relative to the repo root. |
-| `kind` | `living`, `decision`, `record` or `working`. |
+| `kind` | `living`, `design`, `record` or `working`. |
 | `audience` | `people`, `agents` or `both`. |
 | `verdict` | `keep`, `trim`, `merge`, `delete`, `create` or `flag`. |
 | `home` | For `merge`: the doc it goes into. Otherwise empty. |
@@ -27,7 +27,7 @@ Verdicts:
 - **flag**: a human decides what happens to the doc. `why` holds the one question that decides it.
 - **create**: a new doc that becomes a topic's home, such as a proposed ADR. `file` is the path it will have; `words` is `0 → <projected>`.
 
-The kinds limit the verdicts as [ASSESS.md](ASSESS.md) describes: a record takes only `keep`; a decision record takes `keep` or scope-preserving fixes; a working note takes `keep`, `merge` or `delete`, or a flag when unsure.
+The kinds limit the verdicts as [ASSESS.md](ASSESS.md) describes: a record takes only `keep`; a design record takes `keep` or scope-preserving fixes; a working note takes `keep`, `merge` or `delete`, or a flag when unsure.
 
 ## Claims
 
@@ -42,7 +42,7 @@ One row per claim that is fixed or flagged. Verified claims need no row.
 | `correction` | For `fix`: the replacement text. For `flag`: the question a human must answer. |
 | `evidence` | In the format of [SOURCES.md](SOURCES.md). For drift, both sides. |
 
-A `fix` needs evidence that states the correction directly. A record or a drift item only ever gets a `flag`. A fix to a decision record leaves its decision unchanged.
+A `fix` needs evidence that states the correction directly. A record or a drift item only ever gets a `flag`. A fix to a design record leaves its intent unchanged.
 
 ## Ledger
 
@@ -77,7 +77,7 @@ Docs assessed: <n> in <k> clusters. Left out: <paths, with reasons>
 <topic: home doc, one line each>
 
 ## Drift
-<`<id>: <decision record file:line> says <x>; <code path:line> does <y>`, one line per drift item>
+<`<id>: <design record file:line> says <x>; <code path:line> does <y>`, one line per drift item>
 
 ## Flags
 <`<id>: <file or file:line>: <the question a human must answer>`, one line per doc or claim flag>

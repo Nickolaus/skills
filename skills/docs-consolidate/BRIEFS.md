@@ -14,7 +14,7 @@ Docs: <paths>
 Also touching this topic (read, do not judge): <paths>
 Topic homes for the whole target: <path to the map in the run directory>
 Repo root: <path>
-Decision records: <glossary, ADR and ADL paths that exist>
+Design records: <paths of the design records that exist>
 
 How to judge: <path to ASSESS.md>
 How to check claims and write evidence: <path to SOURCES.md>

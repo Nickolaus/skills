@@ -40,8 +40,12 @@ _Avoid_: Cleanup, refactor, dedupe
 What the user points consolidation at: a repo, a folder, a topic, or a list of files.
 _Avoid_: Scope, input
 
+**Design record**:
+A source that states intent and carries an explicit status or a tooling check, such as a decision record, an architecture model kept as code, or the glossary. It is edited in place while its scope and intent hold, and superseded when they change.
+_Avoid_: Architecture doc, spec
+
 **Decision record**:
-An ADR or ADL file that states a decision and why. It is edited in place while the decision's scope and intent hold, and superseded when they change.
+A design record that states one decision and why, such as an ADR or an accepted RFC.
 _Avoid_: Design doc
 
 **Record**:
@@ -61,7 +65,7 @@ The part of a plan that lists every fact leaving a doc, with where it survives o
 _Avoid_: Changelog, diff
 
 **Truth order**:
-The ranking that decides which source wins when two disagree: code, then decision records and the glossary, then pinned third-party sources, then the docs under review.
+The ranking that decides which source wins when two disagree: code, then design records, then pinned third-party sources, then the docs under review.
 _Avoid_: Priority, hierarchy
 
 **Cluster**:
@@ -89,5 +93,5 @@ A fresh-context agent that re-checks every delete, merge, fix and removed fact a
 _Avoid_: Reviewer, checker
 
 **Drift**:
-A disagreement between code and a decision record. It is flagged for a human, never fixed in a doc.
+A disagreement between code and a design record. It is flagged for a human, never fixed in a doc.
 _Avoid_: Bug, inconsistency

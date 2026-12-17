@@ -18,7 +18,7 @@ Fewer words is the result, not the goal. A run that cuts half the text but loses
 
 The **target** is what the user named: a repo, a folder, a topic or files. With none named, ask. The target bounds what you change, not what you read: duplicates, homes and evidence outside it all count. Changes you would make outside it go in the plan as suggestions, not rows; only inbound links get repointed everywhere.
 
-Read the project's glossary, ADRs and other decision records first when they exist; the docs must agree with them.
+Read the project's design records first when they exist (see [SOURCES.md](SOURCES.md)); the docs must agree with them.
 
 ## Process
 
@@ -26,7 +26,7 @@ Keep every artifact in a run directory, `<OS temp dir>/docs-consolidate-<timesta
 
 ### 1. Inventory
 
-List every doc in the target: Markdown, MDX and plain text, plus agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/copilot-instructions.md` and their kin) at any depth. For a topic, search for its terms and their glossary synonyms, not only file names. Leave out vendored, generated and build trees.
+List every doc in the target: Markdown, MDX and plain text, plus agent instruction files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/`, `.github/copilot-instructions.md` and their kin) and diagram files, at any depth. For a topic, search for its terms and their glossary synonyms, not only file names. Leave out vendored, generated and build trees.
 
 For each doc, record its kind, audience and purpose (see [ASSESS.md](ASSESS.md)), its word count, and its inbound links from any file, code and CI config included. Record the baseline: docs, words, words in agent instruction files, broken links.
 

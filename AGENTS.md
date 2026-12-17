@@ -6,7 +6,7 @@ This repo is a catalog of agent skills in the Agent Skills format. Terms are def
 
 Every enforced rule is an assertion in `adl/skills-repo.adl` (Architecture Definition Language, from *Architecture as Code*). Read it before adding or reshaping a skill. `bun run check` enforces each assertion it can check mechanically; check the rest by reading the ADL against your change. When a check fails, decide whether the change or the ADL is wrong, then change that one.
 
-`docs/adr/` records why, only where the why is non-obvious: hard to reverse, surprising without context, and the result of a real trade-off. An ADR names the ADL section it explains and never restates its rules. While the repo is pre-1.0, a changed decision is edited into its existing ADR, even when its scope changes (rename the file if the title changes); git history keeps the old version. This overrides the supersede rule for decision records in `GLOSSARY.md`.
+`docs/adr/` records why, only where the why is non-obvious: hard to reverse, surprising without context, and the result of a real trade-off. An ADR names the ADL section it explains and never restates its rules. While the repo is pre-1.0, a changed decision is edited into its existing ADR, even when its scope changes (rename the file if the title changes); git history keeps the old version. This overrides the supersede rule for design records in `GLOSSARY.md`.
 
 Research notes stay local in `docs/research/` (gitignored). What remains true and worth keeping moves into an ADR, the ADL or a doc; the rest is dropped.
 

@@ -6,6 +6,7 @@ DEFINE SYSTEM Skills Repo AS skills
     DEFINE DOMAIN Skill Catalog AS skills
         DEFINE COMPONENT Docs Consolidate AS docs-consolidate
         DEFINE COMPONENT Docs Maintenance AS docs-maintenance
+        DEFINE COMPONENT Git Commit AS git-commit
     DEFINE DOMAIN Repo Tooling AS scripts
     DEFINE DOMAIN Plugin Manifests AS .claude-plugin
     DEFINE DOMAIN Decision Records AS docs

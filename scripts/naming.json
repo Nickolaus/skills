@@ -14,7 +14,8 @@
   "maxLength": 28,
   "maxSegments": 4,
   "domains": [
-    "docs"
+    "docs",
+    "git"
   ],
   "plainNames": [],
   "denyList": [

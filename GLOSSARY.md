@@ -99,3 +99,13 @@ _Avoid_: Reviewer, checker
 **Drift**:
 A disagreement between code and a design record. It is flagged for a human, never fixed in a doc.
 _Avoid_: Bug, inconsistency
+
+### Commits
+
+**Logical change**:
+One commit's worth of work: it builds and passes tests on its own, can be reverted on its own, and its subject needs no "and". Fixes to it are folded in, not stacked after it.
+_Avoid_: Atomic commit, step
+
+**Merge target**:
+The branch a piece of work will merge into. Commits it already holds are never rewritten; the commits after its merge base are the branch and may be.
+_Avoid_: Main, upstream

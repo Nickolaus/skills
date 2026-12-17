@@ -12,7 +12,8 @@ Small, independent agent skills that compose by name. Each skill is a folder wit
 
 ### Model-invoked
 
-- **docs-maintenance**: keeps docs true while an agent works. It changes docs in place instead of appending, restructures instead of piling up, checks claims against the code, and leaves the story of a change to the commit. Both skills share its rules.
+- **docs-maintenance**: keeps docs true while an agent works. It changes docs in place instead of appending, restructures instead of piling up, checks claims against the code, and leaves the story of a change to the commit. Both docs skills share its rules.
+- **git-commit**: commits so a branch reads as a short series of logical changes. It folds fixes into the commit they belong to, rewrites only what the merge target does not hold yet, and never pushes.
 
 ## Contributing
 

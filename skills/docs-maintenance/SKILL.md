@@ -1,6 +1,6 @@
 ---
 name: docs-maintenance
-description: 'Keep project docs true and current while you work: READMEs, guides, reference, glossaries, design records and agent instruction files (AGENTS.md, CLAUDE.md, GEMINI.md). A living doc states what is true now; edit it in place, restructure instead of appending, and leave the story of a change to the commit or pull request. Use before editing or adding to an existing doc, after a change to code, config, commands or flags that a doc describes, and before writing a summary, report or "what I changed" file into the repo. Checks claims against the code and pinned library versions. Not for writing skills or prompts.'
+description: 'Keep the docs true as the code changes, so each one states the present instead of piling up history. Use before editing or adding to a doc or an agent instruction file (such as AGENTS.md), after changing code, config or commands that a doc describes, and before writing a summary or report file. Not for writing skills or prompts.'
 ---
 
 # Docs Maintenance

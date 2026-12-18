@@ -61,7 +61,7 @@ What a session or investigation left behind, such as a research note, a session 
 _Avoid_: Ephemera, notes, logs
 
 **Canonical home**:
-The one doc where a fact is stated, chosen by who reads it first. Other docs link to it.
+The one place a fact is stated: the doc its reader opens first, or the code that enforces it. Other docs link to it.
 _Avoid_: Source of truth, master doc
 
 **Ledger**:

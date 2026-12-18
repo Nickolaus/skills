@@ -1,6 +1,6 @@
 # Standards
 
-Where a fact belongs, what to cut, what must survive, and how to check a claim.
+Where a fact belongs, what a doc keeps, what to cut, what must survive, and how to check a claim.
 
 ## Audiences
 
@@ -10,17 +10,23 @@ Where a fact belongs, what to cut, what must survive, and how to check a claim.
 
 ## Canonical homes
 
-A fact's home is the doc its reader opens first when they need it:
+A fact's home is the place its reader opens first when they need it:
 
 - How to install, build, run or test: the README quick start, or the agent instruction file for agent-only detail.
 - Why something is the way it is: a design record or an explanation doc.
 - What a term means: the glossary.
-- Exact API, config or schema: a reference doc, or the code itself when the code already states it. Link to the code instead of restating it.
+- Exact values, limits, field lists, formats and validation steps: the code or schema that enforces them. The doc names the file and symbol. A reference doc holds only what no code or schema states, or is generated from it, or serves readers who cannot open the code.
 - How a library behaves: the library's own docs at the pinned version. Link instead of paraphrasing.
 
-Other docs link to the home. A procedure (install, run, test, release) lives whole in one doc; elsewhere, link to it and at most name its single command. Restate a fact outside its home only when the reader would otherwise leave the page mid-task, and then match the home exactly.
+Other docs link to the home. Link to code by path and symbol (function, constant, schema file), never by line number or copied snippet. A procedure (install, run, test, release) lives whole in one doc; elsewhere, link to it and at most name its single command. Restate a fact outside its home only when the reader would otherwise leave the page mid-task, and then match the home exactly.
 
 Prefer an existing doc as a home; create a new one only when none fits.
+
+## What a doc keeps
+
+Keep purpose, how to use it, promises consumers rely on, trust boundaries, and why. If a routine code change would make a sentence false, and nobody would call that change a contract change, the sentence belongs in the code. A promise changes only on purpose.
+
+When consumers depend on a contract that no published schema states, say so instead of copying the code into prose.
 
 ## Chatty: what to cut
 
@@ -28,7 +34,7 @@ Prefer an existing doc as a home; create a new one only when none fits.
 - Summary, overview and conclusion sections that repeat the body; intros that announce the structure.
 - Hedges, filler, enthusiasm, emoji status markers, checklists of finished work.
 - Generic praise and feature lists: "robust", "seamless", "comprehensive".
-- Paraphrases of code that the code states more precisely: function walk-throughs, pasted copies of config.
+- Restatements of code: validation rules, limits, key lists, function walk-throughs, pasted config.
 - Advice true of any project: "write tests", "follow best practices".
 - The story of how the code got here, in a living doc.
 
@@ -44,7 +50,7 @@ Cutting, merging or deleting never loses:
 - migration steps someone on an older version still needs;
 - the only link to something.
 
-When the only copy sits in a doc that is going, move it to its home first.
+When the only copy sits in a doc that is going, move it to its home first. A fact the code or a schema states needs no copy in a doc: the code is its home.
 
 ## Checking claims
 

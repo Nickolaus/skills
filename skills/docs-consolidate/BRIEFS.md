@@ -16,7 +16,7 @@ Topic homes for the whole target: <path to the map in the run directory>
 Repo root: <path>
 Design records: <paths of the design records that exist>
 
-Rules (doc kinds, truth order, evidence, canonical homes, what to cut, what must survive):
+Rules (doc kinds, truth order, evidence, canonical homes, what a doc keeps, what to cut, what must survive):
 <the Kinds section of docs-maintenance and every sibling file it links to, pasted here in full>
 How rules become rows: <path to VERDICTS.md>
 Output format: <path to PLAN-FORMAT.md>, tables Docs, Claims and Ledger.
@@ -44,7 +44,7 @@ Rows: <path to plan.md in the run directory>, rows <IDs>
 For each row:
 - delete or merge: read the doc in full and list every fact in it. Find each fact in the ledger, then open its `to` and confirm the fact is there, or confirm the evidence for `drop-false`. A fact with no ledger line, or not at its `to`, fails the row.
 - fix: open the evidence at the version named and confirm it states the correction.
-- trim: every ledger line for the doc names where the removed fact survives, and the fact is there.
+- trim: list every fact the trim removes. Each has a ledger line, and the fact is at its `to`.
 - ledger line removing an agent instruction: confirm it is duplicated in the surviving instruction file, or false by its evidence.
 
 Write one line per row to <run directory>/verifier.md: `<id>: confirmed`, or `<id>: unconfirmed: <reason>`.

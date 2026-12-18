@@ -18,6 +18,8 @@ Turn the doc kinds, standards and sources of docs-maintenance into plan rows. Ro
 - A claim the evidence contradicts and corrects directly: `fix`.
 - An unverified claim: `flag`.
 - A diagram file that disagrees with the code: `flag`.
+- Implementation detail restated from code: `trim`, with a ledger line naming the file and symbol.
+- A contract consumers depend on that no published schema states: `flag`.
 - Two agent instructions that contradict each other where the truth order cannot settle it: `flag`.
 - Chatty text, or facts already stated in their home: `trim`, with a ledger line for every fact that leaves.
 - A topic with no doc that can be its home: `create`.

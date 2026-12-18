@@ -24,7 +24,7 @@ Every doc is one of four kinds.
 ## Process
 
 1. **Find the home.** Read the project's design records first when they exist; the docs must agree with them. Then find the doc where the fact belongs ("Canonical homes" in [STANDARDS.md](STANDARDS.md)) and read it in full, with the docs it links to.
-2. **Change in place.** Replace what is no longer true; reshape the section when new content changes its structure. Write with the glossary's terms. Cut what [STANDARDS.md](STANDARDS.md) lists as chatty in the parts you touch, and keep everything it lists as what must survive.
+2. **Change in place.** Replace what is no longer true; reshape the section when new content changes its structure. Write with the glossary's terms, and match the doc's heading style and line wrapping. Cut what [STANDARDS.md](STANDARDS.md) lists as chatty in the parts you touch, and keep everything it lists as what must survive.
 3. **Check every claim you write** as "Checking claims" in [STANDARDS.md](STANDARDS.md) describes, against the sources in [SOURCES.md](SOURCES.md). A claim you cannot verify stays out, and you say so.
 4. **Fix the neighbours.** Direct neighbours are the docs that link to or from a doc you touched, and the README or index in its folder. Remove duplicates of what you changed there, and repoint every link to anything you moved.
 5. **Decide whether the work is yours.** Move or merge a section, or move or delete a file, only when all of these hold:

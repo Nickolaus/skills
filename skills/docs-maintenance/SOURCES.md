@@ -28,7 +28,7 @@ Your own memory of a library is not a source.
 
 ## Evidence
 
-Evidence is something a reader can open and see the claim in:
+Evidence is what a plan or report cites, so a reader can open it and see the claim:
 
 - code: `path:line`;
 - third party: `package@version path:line`, or `URL (version)`.

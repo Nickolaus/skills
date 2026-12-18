@@ -19,7 +19,7 @@ Fewer words is the result, not the goal. A run that cuts half the text but loses
 The **target** is what the user named: a repo, a folder, a topic or files. With none named, ask. The target bounds what you change, not what you read: duplicates, homes and evidence outside it all count. Changes you would make outside it go in the plan as suggestions, not rows; only inbound links get repointed everywhere.
 
 Call the Skill tool with "docs-maintenance".
-It holds the rules every step applies: read design records first, doc kinds, the truth order and evidence, canonical homes, glossary terms, what to cut and what must survive. If it cannot be loaded, stop and tell the user to install docs-maintenance alongside this skill. [VERDICTS.md](VERDICTS.md) turns those rules into plan rows.
+It holds the rules every step applies: read design records first, doc kinds, the truth order and evidence, canonical homes, what a doc keeps, glossary terms, what to cut and what must survive. If it cannot be loaded, stop and tell the user to install docs-maintenance alongside this skill. [VERDICTS.md](VERDICTS.md) turns those rules into plan rows.
 
 
 ## Process
@@ -90,10 +90,11 @@ Apply the approved rows only, as planned. Every sentence you write comes from th
 
 ### 9. Check the result
 
-1. Re-read each changed doc in full: it reads as one doc, with no dangling "as mentioned above" and no new duplicates.
-2. Every ledger fact with a home is now in that home.
-3. No link or anchor points at anything removed.
-4. Run the repo's own doc checks if it has any (link checker, Markdown lint, check script).
+1. Re-read each changed doc in full: it reads as one doc, with no dangling "as mentioned above", no new duplicates and no point stated twice in a section. Headings and line wrapping match the doc's conventions.
+2. Diff each changed doc against its old text: every removed sentence has a ledger line or is chatter.
+3. Every ledger fact with a home is now in that home.
+4. No link or anchor points at anything removed.
+5. Run the repo's own doc checks if it has any (link checker, Markdown lint, check script).
 
 Report the files changed and removed, the baseline against the actual result, and the flags left for a human; in git, include `git diff --stat`.
 

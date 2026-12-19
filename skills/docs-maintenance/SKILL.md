@@ -1,6 +1,6 @@
 ---
 name: docs-maintenance
-description: 'Keep the docs true as the code changes, so each one states the present instead of piling up history. Use before editing or adding to a doc or an agent instruction file (such as AGENTS.md), after changing code, config or commands that a doc describes, and before writing a summary or report file. Not for writing skills or prompts.'
+description: 'Keep the docs true as the code changes, so each one states the present instead of piling up history. Use before you plan or edit a doc or an agent instruction file (such as AGENTS.md), after changing code, config or commands that a doc describes, and before writing a summary or report file. Not for writing skills or prompts.'
 ---
 
 # Docs Maintenance
@@ -11,6 +11,8 @@ Keep the docs true while the work changes what they describe. A finished change 
 - each fact stated once, in its **canonical home**, with links where other docs need it;
 - each claim you wrote true against the code and the pinned library versions;
 - the story of the change in the commit or pull request, or in the repo's decision or incident records where they exist.
+
+Read [STANDARDS.md](STANDARDS.md) and [SOURCES.md](SOURCES.md) in full before you plan an edit.
 
 ## Kinds
 
@@ -25,7 +27,7 @@ Every doc is one of four kinds.
 
 1. **Find the home.** Read the project's design records first when they exist; the docs must agree with them. Then find the doc where the fact belongs ("Canonical homes" in [STANDARDS.md](STANDARDS.md)) and read it in full, with the docs it links to.
 2. **Change in place.** Replace what is no longer true; reshape the section when new content changes its structure. Write with the glossary's terms, and match the doc's heading style and line wrapping. Cut what [STANDARDS.md](STANDARDS.md) lists as chatty in the parts you touch, and keep everything it lists as what must survive.
-3. **Check every claim you write** as "Checking claims" in [STANDARDS.md](STANDARDS.md) describes, against the sources in [SOURCES.md](SOURCES.md). A claim you cannot verify stays out, and you say so.
+3. **Check every claim you write** against [SOURCES.md](SOURCES.md), as "Checking claims" in [STANDARDS.md](STANDARDS.md) describes. A claim you cannot verify stays out.
 4. **Fix the neighbours.** Direct neighbours are the docs that link to or from a doc you touched, and the README or index in its folder. Remove duplicates of what you changed there, and repoint every link to anything you moved.
 5. **Decide whether the work is yours.** Move or merge a section, or move or delete a file, only when all of these hold:
    - the work stays within the docs you touched and their direct neighbours;
@@ -35,6 +37,10 @@ Every doc is one of four kinds.
    - the file is neither a design record nor a record.
 
    When any of these fails, or you find drift, leave the files as they are and tell the user that a full docs consolidation is needed, and why.
-6. **Report.** End your reply with one line per doc you moved, merged or deleted, naming where its content went.
+6. **Report.** End your reply with these parts, omitting empty ones:
+   - one line per doc you moved, merged or deleted, naming where its content went;
+   - the evidence for each claim you added or changed;
+   - each claim you left out as unverified;
+   - the neighbours you checked, or "none".
 
-Done when every touched doc is true, every neighbour agrees with it, and the report names every move, merge and deletion.
+Done when every touched doc is true, every neighbour agrees with it, and the report is complete.

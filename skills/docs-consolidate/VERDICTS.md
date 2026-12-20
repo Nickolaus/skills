@@ -5,7 +5,7 @@ Turn the doc kinds, standards and sources of docs-maintenance into plan rows. Ro
 ## By kind
 
 - **Living doc**: any verdict.
-- **Design record**: `keep`, or `fix` rows that leave its intent unchanged. Drift is a `flag` with both sides as evidence. A superseded record missing its "Superseded by" line gets a `fix`.
+- **Design record**: `keep`, or `fix` rows that leave its decision and scope unchanged: corrections, and facts moved in with their evidence. A new decision, requirement, option or scope is a `flag`, or a `create` row for a new record. Drift is a `flag` with both sides as evidence. A superseded record missing its "Superseded by" line gets a `fix`.
 - **Record**: `keep` only; any doubt about its claims is a `flag`.
 - **Working note**: read it against the code as it is now, then choose:
   - **delete**: nothing in it is still true and needed;

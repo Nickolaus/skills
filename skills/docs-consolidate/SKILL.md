@@ -18,13 +18,17 @@ Fewer words is the result, not the goal. A run that cuts half the text but loses
 
 The **target** is what the user named: a repo, a folder, a topic or files. With none named, ask. The target bounds what you change, not what you read: duplicates, homes and evidence outside it all count. Changes you would make outside it go in the plan as suggestions, not rows; only inbound links get repointed everywhere.
 
+A run moves, checks and trims what the docs already say. A question that needs a new or changed decision, requirement or scope becomes a `flag` holding that question.
+
+A run changes doc files only and leaves them uncommitted. Any other change it would make goes under "Suggestions outside the target".
+
 Call the Skill tool with "docs-maintenance".
 It holds the rules every step applies: read design records first, doc kinds, the truth order and evidence, canonical homes, what a doc keeps, glossary terms, what to cut and what must survive. If it cannot be loaded, stop and tell the user to install docs-maintenance alongside this skill. [VERDICTS.md](VERDICTS.md) turns those rules into plan rows.
 
 
 ## Process
 
-Keep every artifact in a run directory, `<OS temp dir>/docs-consolidate-<timestamp>/`. Each stage writes its result there as a file, and later stages read the files, not their memory of them.
+Keep every artifact in a run directory, `<OS temp dir>/docs-consolidate-<timestamp>/`. Each stage writes its result there as a file, and later stages read the files, not their memory of them. A small target shortens each stage but skips none, and the verifier runs whenever the plan has a risky row.
 
 ### 1. Inventory
 
@@ -78,7 +82,7 @@ Write `plan.md` to the run directory in the format of [PLAN-FORMAT.md](PLAN-FORM
 - every delete, merge and fix, one line each;
 - the number of flags, with every **drift** item listed.
 
-Ask the user to approve all rows, rows by verdict, a list of row IDs, or none. Wait for the answer. If the user edits rows, run Reconcile again on the changed plan. Rejecting a row also rejects every row that depends on it, such as a merge into a doc whose `create` row was rejected.
+Ask the user to approve all rows, rows by verdict, a list of row IDs, or none. Wait for the answer. Only a reply to the presented plan approves rows; the request that started the run approves none, whatever it says. If the user edits rows, run Reconcile again on the changed plan. Rejecting a row also rejects every row that depends on it, such as a merge into a doc whose `create` row was rejected.
 
 ### 7. Check before writing
 
@@ -86,7 +90,7 @@ In a git repo, look for uncommitted changes in the files the approved rows touch
 
 ### 8. Apply
 
-Apply the approved rows only, as planned. Every sentence you write comes from the doc set or from a row's evidence; a claim found in neither does not go in. A merge moves the source's surviving facts into the home, in the home's structure and voice, then deletes the source. Repoint every link to a removed doc or section, in any file. Commit nothing.
+Apply the approved rows only, as planned. Every sentence you write comes from the doc set or from a row's evidence; a claim found in neither does not go in. A merge moves the source's surviving facts into the home, in the home's structure and voice, then deletes the source. Repoint every link to a removed doc or section, in any file.
 
 ### 9. Check the result
 

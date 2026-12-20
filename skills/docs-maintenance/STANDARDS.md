@@ -18,7 +18,7 @@ A fact's home is the place its reader opens first when they need it:
 - Exact values, limits, field lists, formats and validation steps: the code or schema that enforces them. The doc names the file and symbol. A reference doc holds only what no code or schema states, or is generated from it, or serves readers who cannot open the code.
 - How a library behaves: the library's own docs at the pinned version. Link instead of paraphrasing.
 
-Other docs link to the home. Link to code by path and symbol (function, constant, schema file), never by line number or copied snippet. A procedure (install, run, test, release) lives whole in one doc; elsewhere, link to it and at most name its single command. Restate a fact outside its home only when the reader would otherwise leave the page mid-task, and then match the home exactly.
+Other docs link to the home. Links point from a working note to the docs that outlive it, never the other way, because the note is meant to go. A design record or living doc states what it needs from a note itself, with its evidence ([SOURCES.md](SOURCES.md)). When the repo's own policy lets these docs link working notes, follow it and report each such link. Link to code by path and symbol (function, constant, schema file), never by line number or copied snippet. A procedure (install, run, test, release) lives whole in one doc; elsewhere, link to it and at most name its single command. Restate a fact outside its home only when the reader would otherwise leave the page mid-task, and then match the home exactly.
 
 Prefer an existing doc as a home; create a new one only when none fits.
 

@@ -44,6 +44,8 @@ One row per claim that is fixed or flagged. Verified claims need no row.
 
 A `fix` needs evidence that states the correction directly. A record or a drift item only gets a `flag`.
 
+Every sentence a row adds to or changes in a design record gets a `fix` row here with its exact text in `correction`, links included, and `claim` set to `new` for added text. Approving the plan then approves those words.
+
 ## Ledger
 
 One line per fact that leaves a doc. Chatter that carries no information needs no line.

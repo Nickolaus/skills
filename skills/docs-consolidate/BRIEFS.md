@@ -43,7 +43,7 @@ Rows: <path to plan.md in the run directory>, rows <IDs>
 
 For each row:
 - delete or merge: read the doc in full and list every fact in it. Find each fact in the ledger, then open its `to` and confirm the fact is there, or confirm the evidence for `drop-false`. A fact with no ledger line, or not at its `to`, fails the row.
-- fix: open the evidence at the version named and confirm it states the correction.
+- fix: open the evidence at the version named, as it stands before the plan's changes, and confirm it states the correction. Evidence that is the row's own new text leaves the row unconfirmed.
 - trim: list every fact the trim removes. Each has a ledger line, and the fact is at its `to`.
 - ledger line removing an agent instruction: confirm it is duplicated in the surviving instruction file, or false by its evidence.
 

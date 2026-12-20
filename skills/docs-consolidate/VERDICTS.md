@@ -5,7 +5,7 @@ Turn the doc kinds, standards and sources of docs-maintenance into plan rows. Ro
 ## By kind
 
 - **Living doc**: any verdict.
-- **Design record**: `keep`, or `fix` rows that leave its decision and scope unchanged: corrections, and facts moved in with their evidence. A new decision, requirement, option or scope is a `flag`, or a `create` row for a new record. Drift is a `flag` with both sides as evidence. A superseded record missing its "Superseded by" line gets a `fix`.
+- **Design record**: `keep`, or `fix` rows that leave its decision and scope unchanged: corrections, and reasons moved in from notes. Detail that fails the test in "What a doc keeps" of docs-maintenance gets a `trim` with a ledger line naming its home where the repo edits records in place, and a `flag` where it freezes accepted records. A new decision, requirement, option or scope is a `flag`, or a `create` row for a new record. Drift is a `flag` with both sides as evidence. A superseded record missing its "Superseded by" line gets a `fix`.
 - **Record**: `keep` only; any doubt about its claims is a `flag`.
 - **Working note**: read it against the code as it is now, then choose:
   - **delete**: nothing in it is still true and needed;
@@ -23,4 +23,4 @@ Turn the doc kinds, standards and sources of docs-maintenance into plan rows. Ro
 - Two agent instructions that contradict each other where the truth order cannot settle it: `flag`.
 - Chatty text, or facts already stated in their home: `trim`, with a ledger line for every fact that leaves.
 - A topic with no doc that can be its home: `create`.
-- A design record or living doc linking a working note: `fix` that moves the needed facts in with their evidence and removes the link. Where the repo's own policy allows such links: `flag`.
+- A design record or living doc linking a working note: `fix` that moves the needed reason or rule in and removes the link. Where the repo's own policy allows such links: `flag`.

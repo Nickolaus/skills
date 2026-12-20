@@ -55,8 +55,8 @@ One line per fact that leaves a doc. Chatter that carries no information needs n
 | `id` | The docs row it belongs to. |
 | `from` | `file#section`. |
 | `fact` | The fact, in one line. |
-| `action` | `dedupe` (already in its home, a doc or code), `move` (goes to its home), `harvest` (from a working note), or `drop-false` (contradicted by evidence). |
-| `to` | For `dedupe`, `move` and `harvest`: where it survives, as `file#section`, or `path symbol` for code. For `drop-false`: the evidence. |
+| `action` | `dedupe` (already in its home, a doc or code), `move` (goes to its home), `harvest` (from a working note), `retire` (evidence for a recorded decision, kept in history), or `drop-false` (contradicted by evidence). |
+| `to` | For `dedupe`, `move` and `harvest`: where it survives, as `file#section`, or `path symbol` for code. For `retire`: `<commit>:<path>`, a commit on the merge target that holds the fact. For `drop-false`: the evidence. |
 
 ## Plan file
 

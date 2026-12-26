@@ -47,6 +47,8 @@ For each row:
 - trim: list every fact the trim removes. Each has a ledger line, and the fact is at its `to`.
 - ledger line removing an agent instruction: confirm it is duplicated in the surviving instruction file, or false by its evidence.
 
+Only a failed check above makes a row `unconfirmed`; wording that passes them stays as planned.
+
 Write one line per row to <run directory>/verifier.md: `<id>: confirmed`, or `<id>: unconfirmed: <reason>`.
 
 Reply with the output path and the unconfirmed count.

@@ -90,7 +90,7 @@ In a git repo, look for uncommitted changes in the files the approved rows touch
 
 ### 8. Apply
 
-Apply the approved rows only, as planned. Every sentence you write comes from the doc set or from a row's evidence; a claim found in neither does not go in. A merge moves the source's surviving facts into the home, in the home's structure and voice, then deletes the source. Repoint every link to a removed doc or section, in any file.
+Apply the approved rows only, as planned. Every sentence you write comes from the doc set or from a row's evidence; a claim found in neither does not go in. A merge moves the source's surviving sentences into the home's structure, then deletes the source. Each sentence keeps its wording unless a row gives its new text or it has a defect that step 2 of docs-maintenance names. Repoint every link to a removed doc or section, in any file.
 
 ### 9. Check the result
 

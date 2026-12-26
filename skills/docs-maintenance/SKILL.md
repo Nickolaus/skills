@@ -1,6 +1,6 @@
 ---
 name: docs-maintenance
-description: 'Keep the docs true as the code changes, so each one states the present instead of piling up history. Use before you plan or edit a doc or an agent instruction file (such as AGENTS.md), after changing code, config or commands that a doc describes, and before writing a summary or report file. Not for writing skills or prompts.'
+description: 'Keep the docs true as the code changes, so each one states the present instead of piling up history. Use before you plan or edit a doc or an agent instruction file (such as AGENTS.md), after changing code, config or commands that a doc describes, before writing a summary or report file, and when reviewing doc changes. Not for writing skills.'
 ---
 
 # Docs Maintenance
@@ -12,7 +12,7 @@ Keep the docs true while the work changes what they describe. A finished change 
 - each claim you wrote true against the code and the pinned library versions;
 - the story of the change in the commit or pull request, or in the repo's decision or incident records where they exist.
 
-Read [STANDARDS.md](STANDARDS.md) and [SOURCES.md](SOURCES.md) in full before you plan an edit.
+Read [STANDARDS.md](STANDARDS.md) and [SOURCES.md](SOURCES.md) in full before you plan an edit. A subagent you give doc edits or a doc review loads this skill, or gets this file pasted into its brief with the absolute paths of its sibling files.
 
 ## Kinds
 
@@ -44,3 +44,7 @@ Every doc is one of four kinds.
    - the neighbours you checked, or "none".
 
 Done when every touched doc is true, every neighbour agrees with it, and the report is complete.
+
+## Reviewing doc changes
+
+A finding names one defect and its evidence: a step 2 defect in changed text, an unverified claim, a fact or qualifier the change lost, or a neighbour or link left wrong. Anything else is a suggestion: report it and leave it unapplied. A re-review gets the earlier findings and their fixes, and checks those fixes and the sentences they touched. A finding that reverses a change an earlier round accepted needs evidence that round did not have. Review ends when no finding remains.
